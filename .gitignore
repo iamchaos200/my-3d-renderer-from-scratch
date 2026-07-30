@@ -1,0 +1,26 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled output
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Generated render output (keep the code, not every test render)
+output.ppm
+output.png
+*.ppm
+
+# IDE / editor junk
+.vscode/ipch/
+.idea/
+*.swp
+.DS_Store
+
+# But DO keep curated screenshots for the README/portfolio
+!screenshots/*.png
+!screenshots/*.gif
